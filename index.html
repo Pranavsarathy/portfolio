@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pranav S — AI & Machine Learning Engineer | Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Pranav S — B.Tech Artificial Intelligence & Data Science student, Machine Learning developer, and full-stack engineer building autonomous AI agents and intelligent systems.">
+  <meta name="keywords" content="Pranav S, Artificial Intelligence, Machine Learning, Portfolio, Data Science, Full Stack, Coimbatore, AI Agents, Python">
+  <meta name="author" content="Pranav S">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Google Fonts: Antonio (for high-impact display headlines) & Manrope (for editorial UI & body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Manrope:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Three.js for 3D Glowing Valley Canvas -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fullscreen 3D Glowing Valley Canvas -->
+  <div id="valley-container" aria-hidden="true">
+    <canvas id="valley-canvas"></canvas>
+    <div class="valley-vignette"></div>
+    <div class="valley-fog"></div>
+  </div>
+
+  <!-- Custom Cursor & Stardust Trail Canvas -->
+  <canvas id="cursor-canvas" class="cursor-trail-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" id="cursor-glow"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <span class="loader-pulse"></span>
+      <p class="loader-text">GATHERING NEURAL PARTICLES...</p>
+    </div>
+  </div>
+
+  <!-- Fixed Top Header -->
+  <header class="site-header">
+    <a class="logo" href="#hero" aria-label="Pranav S Home">
+      <span class="logo-mark">⚡</span>
+      <span class="logo-text">PRANAV S</span>
+      <span class="status-badge" title="Open to opportunities">
+        <span class="status-dot"></span> Available
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#journey" class="nav-link">Journey</a>
+      <a href="#contact" class="pill nav-cta">Let’s talk</a>
+    </nav>
+  </header>
+
+  <!-- Main Scrollable Content Container -->
+  <main class="page-content" id="main-content">
+
+    <!-- HERO SECTION (Fernhollow-inspired immersive 3D scene layer) -->
+    <section class="hero-section" id="hero">
+      <div class="hero-center">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-chip">AI & DATA SCIENCE SPECIALIST</span>
+          <span class="eyebrow-divider">/</span>
+          <span class="eyebrow-location"><i data-lucide="map-pin"></i> Coimbatore, India</span>
+        </div>
+
+        <h1 class="hero-headline">
+          GROWN, NOT BUILT.
+        </h1>
+
+        <p class="hero-tagline">
+          Rooted in algorithms. <br class="mobile-break">
+          Built for autonomous intelligence.
+        </p>
+
+        <div class="hero-cta-group">
+          <a class="go-circle" href="#projects" id="go-btn" aria-label="Explore Projects">
+            <svg viewBox="0 0 24 24" class="arrow-svg">
+              <path d="M4 12h16M14 6l6 6-6 6" />
+            </svg>
+          </a>
+          <span class="go-hint">Explore Projects</span>
+        </div>
+      </div>
+
+      <!-- Hero Bottom Corner Controls -->
+      <div class="hero-corner-controls">
+        <div class="scroll-indicator">
+          <span>SCROLL TO WANDER</span>
+          <i class="divider-line"></i>
+        </div>
+
+        <!-- Ambient Generative Sound Synthesizer Toggle -->
+        <button class="sound-toggle" id="sound-btn" aria-pressed="false" aria-label="Toggle ambient generative sound">
+          <svg viewBox="0 0 24 24" class="sound-icon">
+            <path d="M4 9.5v5h3.5L12 18V6L7.5 9.5Z" />
+            <path class="wave wave-1" d="M15.5 9a4 4 0 0 1 0 6" />
+            <path class="wave wave-2" d="M18 6.5a7.5 7.5 0 0 1 0 11" />
+            <path class="mute-x" d="m16 10 4 4m0-4-4 4" />
+          </svg>
+          <span class="sound-tooltip">Atmosphere Sound</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ABOUT / OVERVIEW SECTION -->
+    <section class="section about-section" id="about">
+      <div class="section-container">
+        <div class="section-tag">
+          <span class="tag-num">01</span>
+          <span class="tag-label">WHO I AM</span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main">
+            <h2 class="section-heading">
+              Engineering the intersection of <em>predictive AI</em> and <em>modern full-stack systems</em>.
+            </h2>
+            <div class="about-bio">
+              <p>
+                I am a motivated engineering scholar specializing in <strong>Artificial Intelligence & Data Science</strong> at Karpagam Academy of Higher Education. My focus lies at the bleeding edge of intelligent computing — architecting multi-step autonomous AI agents, retrieval-augmented generation (RAG) pipelines, and high-performance machine learning workflows.
+              </p>
+              <p>
+                Beyond mathematical modeling, I possess solid full-stack engineering proficiency in Python, modern JavaScript, SQL, and reactive frameworks. I bridge the gap between algorithmic research and real-world utility: turning raw telemetry, medical diagnostics, and tabular datasets into actionable, beautiful software.
+              </p>
+            </div>
+
+            <div class="contact-quick-pills">
+              <a href="mailto:pranavsarathy2006@gmail.com" class="quick-pill">
+                <i data-lucide="mail"></i> pranavsarathy2006@gmail.com
+              </a>
+              <a href="tel:+918438433848" class="quick-pill">
+                <i data-lucide="phone"></i> +91 8438433848
+              </a>
+              <span class="quick-pill static">
+                <i data-lucide="map-pin"></i> Coimbatore, Tamil Nadu
+              </span>
+            </div>
+          </div>
+
+          <div class="about-stats-card">
+            <div class="stat-item">
+              <span class="stat-number">7.74</span>
+              <span class="stat-unit">CGPA</span>
+              <span class="stat-label">B.Tech AI & Data Science</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">07+</span>
+              <span class="stat-unit">Projects</span>
+              <span class="stat-label">AI, RAG, BI & Machine Learning</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">2025</span>
+              <span class="stat-unit">Finalist</span>
+              <span class="stat-label">HackImpact National Final Round</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-unit">Dedication</span>
+              <span class="stat-label">Problem Solving & Analytical Thinking</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS MATRIX SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="section-container">
+        <div class="section-tag">
+          <span class="tag-num">02</span>
+          <span class="tag-label">CAPABILITIES & ARSENAL</span>
+        </div>
+
+        <h2 class="section-heading">Mastering intelligence from data arrays to agent workflows.</h2>
+
+        <div class="skills-grid">
+          <!-- Card 1: AI & Machine Learning -->
+          <div class="skill-card featured-skill">
+            <div class="skill-card-header">
+              <div class="skill-icon"><i data-lucide="brain"></i></div>
+              <h3>Artificial Intelligence & ML</h3>
+            </div>
+            <p class="skill-desc">Generative architectures, intelligent reasoning, mathematical analysis, and data transformation.</p>
+            <div class="skill-pills">
+              <span class="pill-badge highlight">Machine Learning</span>
+              <span class="pill-badge highlight">Artificial Intelligence</span>
+              <span class="pill-badge highlight">Prompt Engineering</span>
+              <span class="pill-badge highlight">NumPy</span>
+              <span class="pill-badge highlight">Pandas</span>
+              <span class="pill-badge highlight">Matplotlib</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Programming Languages -->
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon"><i data-lucide="code-2"></i></div>
+              <h3>Programming & Algorithms</h3>
+            </div>
+            <p class="skill-desc">Algorithmic foundations, object-oriented design, structured databases, and computational pipelines.</p>
+            <div class="skill-pills">
+              <span class="pill-badge highlight">Python</span>
+              <span class="pill-badge highlight">Java</span>
+              <span class="pill-badge">SQL (MySQL)</span>
+              <span class="pill-badge">HTML</span>
+              <span class="pill-badge">CSS</span>
+              <span class="pill-badge">Data Structures & Algorithms</span>
+              <span class="pill-badge">R (Basic)</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Tools & Modern Technologies -->
+          <div class="skill-card full-width-skill">
+            <div class="skill-card-header">
+              <div class="skill-icon"><i data-lucide="layers"></i></div>
+              <h3>Tools, Platforms & Technologies</h3>
+            </div>
+            <p class="skill-desc">End-to-end modern developer ecosystem: agentic frameworks, cloud hosting, vector search, databases, and deployment pipelines.</p>
+            <div class="skill-pills">
+              <span class="pill-badge highlight">LangChain / LangGraph</span>
+              <span class="pill-badge highlight">RAG Pipelines</span>
+              <span class="pill-badge highlight">LLM Development</span>
+              <span class="pill-badge highlight">Hugging Face</span>
+              <span class="pill-badge highlight">Scikit-learn</span>
+              <span class="pill-badge">Firebase (Database)</span>
+              <span class="pill-badge">Vercel (Hosting)</span>
+              <span class="pill-badge">Docker</span>
+              <span class="pill-badge">AWS</span>
+              <span class="pill-badge">DevOps</span>
+              <span class="pill-badge">REST APIs</span>
+              <span class="pill-badge">Git / GitHub</span>
+              <span class="pill-badge">MySQL</span>
+              <span class="pill-badge">MongoDB</span>
+              <span class="pill-badge">Cursor</span>
+              <span class="pill-badge">VS Code</span>
+              <span class="pill-badge">Jupyter</span>
+              <span class="pill-badge">Figma</span>
+              <span class="pill-badge">DaVinci Resolve</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Soft Skills & Creative Execution -->
+          <div class="skill-card full-width-skill">
+            <div class="skill-card-header">
+              <div class="skill-icon"><i data-lucide="sparkles"></i></div>
+              <h3>Cognitive Strengths & Creative Execution</h3>
+            </div>
+            <div class="soft-skills-cluster">
+              <div class="soft-badge">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Problem Solving & Critical Thinking</strong>
+                  <span>Deconstructing algorithmic and architectural bottlenecks into elegant, scalable solutions.</span>
+                </div>
+              </div>
+              <div class="soft-badge">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Analytical Thinking & Content Analysis</strong>
+                  <span>Rigorous data-backed reasoning, performance benchmarking, and insight extraction from raw content.</span>
+                </div>
+              </div>
+              <div class="soft-badge">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Event Management & Coordination</strong>
+                  <span>Proven record orchestrating technical initiatives, collaborative hackathons, and team showcases.</span>
+                </div>
+              </div>
+              <div class="soft-badge">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Adaptability & Fast Learning</strong>
+                  <span>Rapid onboarding onto cutting-edge AI frameworks, frontier model updates, and deployment tooling.</span>
+                </div>
+              </div>
+              <div class="soft-badge">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Advanced Editing & Video Editing</strong>
+                  <span>Proficient post-production, timeline mastering, and dynamic pacing using DaVinci Resolve.</span>
+                </div>
+              </div>
+              <div class="soft-badge">
+                <i data-lucide="check-circle-2"></i>
+                <div>
+                  <strong>Content Creation & Narrative Design</strong>
+                  <span>Synthesizing complex technical AI concepts into engaging visual presentations and digital media.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="section-container">
+        <div class="section-tag">
+          <span class="tag-num">03</span>
+          <span class="tag-label">SELECTED WORKS</span>
+        </div>
+
+        <div class="projects-header-row">
+          <h2 class="section-heading">Engineered with precision. Deployed for impact.</h2>
+          
+          <!-- Category Filter Tabs -->
+          <div class="filter-tabs" id="project-filters">
+            <button class="filter-btn active" data-filter="all">All (7)</button>
+            <button class="filter-btn" data-filter="ai-agents">Agents & LLMs</button>
+            <button class="filter-btn" data-filter="data-bi">BI & Analytics</button>
+            <button class="filter-btn" data-filter="vision-ml">Vision & ML</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- Project 1: Nexus AI -->
+          <article class="project-card" data-category="ai-agents vision-ml">
+            <div class="project-card-glow"></div>
+            <div class="project-header">
+              <span class="project-num">01</span>
+              <span class="project-badge">LLM & RAG ASSISTANT</span>
+            </div>
+            <h3 class="project-title">Nexus AI</h3>
+            <p class="project-summary">Developed an AI-powered assistant using LLM and RAG for intelligent conversation, multimodal image recognition, and automated document analysis.</p>
+            <div class="project-tags">
+              <span>LLM</span>
+              <span>RAG</span>
+              <span>Image Recognition</span>
+              <span>Document Analyse</span>
+              <span>Python</span>
+              <span>Hugging Face</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-action view-details-btn" data-project="nexus">
+                <span>Inspect Architecture</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2: Powerful AI Agent -->
+          <article class="project-card" data-category="ai-agents">
+            <div class="project-card-glow"></div>
+            <div class="project-header">
+              <span class="project-num">02</span>
+              <span class="project-badge">AUTONOMOUS REASONING</span>
+            </div>
+            <h3 class="project-title">Powerful AI Agent</h3>
+            <p class="project-summary">AI agent project focused on intelligent task handling, multi-step reasoning, and tool-assisted automation with self-correcting execution paths.</p>
+            <div class="project-tags">
+              <span>LangChain</span>
+              <span>LangGraph</span>
+              <span>Python</span>
+              <span>Tool Automation</span>
+              <span>LLM</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-action view-details-btn" data-project="agent">
+                <span>Inspect Architecture</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3: Own Business Intelligence -->
+          <article class="project-card" data-category="data-bi">
+            <div class="project-card-glow"></div>
+            <div class="project-header">
+              <span class="project-num">03</span>
+              <span class="project-badge">POWER BI-INSPIRED</span>
+            </div>
+            <h3 class="project-title">Own Business Intelligence</h3>
+            <p class="project-summary">An advanced Power BI-inspired business intelligence platform that transforms raw data into interactive dashboards, real-time visualizations, and actionable insights through powerful analytics and reporting tools.</p>
+            <div class="project-tags">
+              <span>Business Intelligence</span>
+              <span>Real-Time Dashboards</span>
+              <span>Data Analytics</span>
+              <span>Reporting Tools</span>
+              <span>Pandas</span>
+              <span>Interactive UI</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-action view-details-btn" data-project="bi">
+                <span>Inspect Architecture</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4: AI Resume Analysis -->
+          <article class="project-card" data-category="ai-agents">
+            <div class="project-card-glow"></div>
+            <div class="project-header">
+              <span class="project-num">04</span>
+              <span class="project-badge">NLP & ATS</span>
+            </div>
+            <h3 class="project-title">AI Resume Analysis</h3>
+            <p class="project-summary">AI-powered application for analyzing resumes and extracting relevant candidate information to support intelligent resume evaluation and skill matching.</p>
+            <div class="project-tags">
+              <span>NLP</span>
+              <span>Information Extraction</span>
+              <span>Resume Parsing</span>
+              <span>Python</span>
+              <span>Streamlit</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-action view-details-btn" data-project="resume">
+                <span>Inspect Architecture</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 5: AI GPT -->
+          <article class="project-card clickable-card" data-category="ai-agents" data-live-url="https://aigptpro.vercel.app/chat">
+            <div class="project-card-glow"></div>
+            <div class="project-header">
+              <span class="project-num">05</span>
+              <span class="project-badge live-badge"><span class="live-dot"></span> LIVE DEPLOYMENT</span>
+            </div>
+            <h3 class="project-title">
+              <a href="https://aigptpro.vercel.app/chat" target="_blank" rel="noopener noreferrer" class="title-link">
+                AI GPT <i data-lucide="arrow-up-right" class="inline-arrow"></i>
+              </a>
+            </h3>
+            <p class="project-summary">AI-based conversational application designed to interact with users, maintain dialogue context, and generate intelligent, context-aware responses.</p>
+            <div class="project-tags">
+              <span>Generative AI</span>
+              <span>Prompt Engineering</span>
+              <span>LLM</span>
+              <span>REST APIs</span>
+              <span>Python</span>
+              <span>Vercel</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://aigptpro.vercel.app/chat" target="_blank" rel="noopener noreferrer" class="live-pill-btn">
+                <i data-lucide="external-link"></i>
+                <span>Launch App</span>
+              </a>
+              <button class="btn-action view-details-btn" data-project="gpt">
+                <span>Inspect Architecture</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 6: Traffic Detection System -->
+          <article class="project-card" data-category="vision-ml">
+            <div class="project-card-glow"></div>
+            <div class="project-header">
+              <span class="project-num">06</span>
+              <span class="project-badge">COMPUTER VISION</span>
+            </div>
+            <h3 class="project-title">Traffic Detection System</h3>
+            <p class="project-summary">Computer-vision based system designed to detect and analyze traffic density and flow metrics in real-time using state-of-the-art AI/ML techniques.</p>
+            <div class="project-tags">
+              <span>Computer Vision</span>
+              <span>AI/ML</span>
+              <span>Vehicle Tracking</span>
+              <span>Video Analytics</span>
+              <span>OpenCV</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-action view-details-btn" data-project="traffic">
+                <span>Inspect Architecture</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 7: Data Visualization Application -->
+          <article class="project-card" data-category="data-bi">
+            <div class="project-card-glow"></div>
+            <div class="project-header">
+              <span class="project-num">07</span>
+              <span class="project-badge">DATA ANALYTICS</span>
+            </div>
+            <h3 class="project-title">Data Visualization Application</h3>
+            <p class="project-summary">Comprehensive application for cleaning, analyzing, and presenting data through interactive visualizations, statistical metrics, and dynamic dashboards.</p>
+            <div class="project-tags">
+              <span>Data Cleaning</span>
+              <span>Matplotlib</span>
+              <span>NumPy</span>
+              <span>Pandas</span>
+              <span>Dashboards</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-action view-details-btn" data-project="datavis">
+                <span>Inspect Architecture</span>
+                <i data-lucide="arrow-up-right"></i>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION (JOURNEY) SECTION -->
+    <section class="section journey-section" id="journey">
+      <div class="section-container">
+        <div class="section-tag">
+          <span class="tag-num">04</span>
+          <span class="tag-label">ACADEMIC & PROFESSIONAL PATH</span>
+        </div>
+
+        <h2 class="section-heading">Milestones, mentorship, and foundational rigor.</h2>
+
+        <div class="journey-columns">
+          
+          <!-- Column 1: Education -->
+          <div class="journey-col">
+            <div class="journey-col-header">
+              <div class="journey-col-icon"><i data-lucide="graduation-cap"></i></div>
+              <h3>Education</h3>
+            </div>
+
+            <div class="timeline">
+              <div class="timeline-item active">
+                <div class="timeline-bullet"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-year">Pursuing</span>
+                  <span class="timeline-score-pill">CGPA 7.74</span>
+                </div>
+                <h4 class="timeline-title">B.Tech – Artificial Intelligence & Data Science</h4>
+                <p class="timeline-sub">Karpagam Academy of Higher Education</p>
+                <p class="timeline-desc">Specialized curriculum in Machine Learning, Statistical Inference, Neural Networks, Database Architectures, and Autonomous Intelligent Systems.</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-bullet"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-year">Higher Secondary</span>
+                  <span class="timeline-score-pill">71.6%</span>
+                </div>
+                <h4 class="timeline-title">Higher Secondary Certificate (HSC)</h4>
+                <p class="timeline-sub">Pandit Nehru Matric Hr. Sec. School</p>
+                <p class="timeline-desc">Mathematics, Physics, Chemistry, and Computer Science foundation.</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-bullet"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-year">Secondary</span>
+                  <span class="timeline-score-pill">79.33%</span>
+                </div>
+                <h4 class="timeline-title">Secondary School Leaving Certificate (SSLC)</h4>
+                <p class="timeline-sub">Pandit Nehru Matric Hr. Sec. School</p>
+                <p class="timeline-desc">Academic excellence and foundational science education.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Professional Experience & Certifications -->
+          <div class="journey-col">
+            <div class="journey-col-header">
+              <div class="journey-col-icon"><i data-lucide="award"></i></div>
+              <h3>Experience & Certifications</h3>
+            </div>
+
+            <div class="timeline">
+              <!-- Internship -->
+              <div class="timeline-item active">
+                <div class="timeline-bullet"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-year">Internship</span>
+                  <span class="timeline-score-pill">Web Dev</span>
+                </div>
+                <h4 class="timeline-title">Full Stack Web Development Intern</h4>
+                <p class="timeline-sub">Pantech e-Learning</p>
+                <p class="timeline-desc">Hands-on architectural exposure to responsive frontends, backend REST connectivity, responsive UI layouts, and asynchronous data pipelines.</p>
+              </div>
+
+              <!-- CSC -->
+              <div class="timeline-item">
+                <div class="timeline-bullet"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-year">Diploma</span>
+                  <span class="timeline-score-pill">Java</span>
+                </div>
+                <h4 class="timeline-title">Advanced Diploma in Java Programming</h4>
+                <p class="timeline-sub">CSC</p>
+                <p class="timeline-desc">Rigorous training in Object-Oriented Programming, Java collections, multithreading, and algorithmic design.</p>
+              </div>
+
+              <!-- Certifications Block -->
+              <div class="certifications-card">
+                <h4 class="cert-card-title"><i data-lucide="shield-check"></i> Key Certifications & Honors</h4>
+                <ul class="cert-list">
+                  <li>
+                    <span class="cert-bullet">⚡</span>
+                    <div>
+                      <strong>HackImpact 2025 — Final Round Shortlisted</strong>
+                      <span class="cert-sub">Selected as a national finalist for innovative Java & algorithmic solutions.</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="cert-bullet">⚡</span>
+                    <div>
+                      <strong>Acquiring Data — IT-ITeS SSC NASSCOM</strong>
+                      <span class="cert-sub">Certified competency in data ingestion, extraction standards, and governance.</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="cert-bullet">⚡</span>
+                    <div>
+                      <strong>R Language for Statistical Computing</strong>
+                      <span class="cert-sub">Applied statistical modeling, probability distributions, and exploratory data analysis.</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="cert-bullet">⚡</span>
+                    <div>
+                      <strong>AI Using Microcontroller (2026 Skill Development)</strong>
+                      <span class="cert-sub">Embedded intelligence and edge inference on hardware microcontrollers.</span>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="cert-bullet">⚡</span>
+                    <div>
+                      <strong>Universal Human Values (AICTE)</strong>
+                      <span class="cert-sub">Professional ethics, leadership, and ethical technology development.</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="section-container">
+        <div class="section-tag">
+          <span class="tag-num">05</span>
+          <span class="tag-label">INITIATE CONNECTION</span>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-left">
+            <h2 class="section-heading">Let’s build something remarkable together.</h2>
+            <p class="contact-lead">
+              Whether you are looking for an AI/ML engineer for an upcoming challenge, seeking full-stack agent integrations, or exploring collaborative research, my inbox is always open.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method-card">
+                <div class="method-icon"><i data-lucide="mail"></i></div>
+                <div class="method-info">
+                  <span class="method-label">Direct Email</span>
+                  <a href="mailto:pranavsarathy2006@gmail.com" class="method-val">pranavsarathy2006@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="pranavsarathy2006@gmail.com" title="Copy to clipboard">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-method-card">
+                <div class="method-icon"><i data-lucide="phone"></i></div>
+                <div class="method-info">
+                  <span class="method-label">Phone & WhatsApp</span>
+                  <a href="tel:+918438433848" class="method-val">+91 8438433848</a>
+                </div>
+                <button class="copy-btn" data-copy="+918438433848" title="Copy to clipboard">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-method-card">
+                <div class="method-icon"><i data-lucide="map-pin"></i></div>
+                <div class="method-info">
+                  <span class="method-label">Location</span>
+                  <span class="method-val">Coimbatore, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="social-row">
+              <a href="https://github.com" target="_blank" rel="noopener" class="social-btn" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="mailto:pranavsarathy2006@gmail.com" class="social-btn" aria-label="Send Email">
+                <i data-lucide="send"></i>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Message Form -->
+          <div class="contact-right">
+            <form class="contact-form" id="contact-form">
+              <div class="form-title">
+                <h3>Send a Message</h3>
+                <span class="form-desc">Direct transmission to Pranav S</span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <input type="text" id="form-name" required placeholder="Jane Doe" autocomplete="name">
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">Your Email</label>
+                <input type="email" id="form-email" required placeholder="jane@example.com" autocomplete="email">
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" required placeholder="Project Inquiry / Job Opportunity">
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" rows="5" required placeholder="Tell me about your project, team, or opportunity..."></textarea>
+              </div>
+
+              <button type="submit" class="submit-pill" id="form-submit-btn">
+                <span>Transmit Message</span>
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <div class="form-status" id="form-status"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-left">
+          <span class="footer-logo">PRANAV S</span>
+          <p class="footer-copy">Grown, not built. Engineered with modern intelligence.</p>
+        </div>
+        <div class="footer-right">
+          <span class="footer-tag">Coimbatore, Tamil Nadu • 2026</span>
+          <a href="#hero" class="back-to-top" aria-label="Return to top">
+            <span>Back to top</span>
+            <i data-lucide="arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close dialog">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body" id="modal-body">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Notification -->
+  <div class="toast-container" id="toast"></div>
+
+  <!-- Main Application Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
