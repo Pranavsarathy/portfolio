@@ -17,7 +17,8 @@
       summary: 'Developed an AI-powered assistant utilizing Large Language Models and Retrieval-Augmented Generation for intelligent conversation, multimodal image recognition, and automated document analysis.',
       problem: 'Information silos and multimodal fragmentation prevent users from obtaining grounded reasoning across disparate formats (text documents, images, and queries).',
       architecture: 'Combines vision-language encoders and dense vector embeddings with vector stores. Features a contextual RAG pipeline that chunks and indexes uploaded documents, performing semantic retrieval with citations while supporting multi-modal image interpretation.',
-      techStack: ['LLM', 'RAG Pipelines', 'Hugging Face', 'Image Recognition', 'Document Analyse', 'Python', 'Vector DB']
+      techStack: ['LLM', 'RAG Pipelines', 'Hugging Face', 'Image Recognition', 'Document Analyse', 'Python', 'Vector DB', 'Vercel'],
+      liveUrl: 'https://frontend-o63p10zw0-pranav-f159.vercel.app/dashboard'
     },
     agent: {
       title: 'Powerful AI Agent',
