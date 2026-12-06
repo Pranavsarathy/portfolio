@@ -35,7 +35,8 @@
       summary: 'An advanced Power BI-inspired business intelligence platform that transforms raw data into interactive dashboards, real-time visualizations, and actionable insights through powerful data analytics and reporting tools.',
       problem: 'Traditional BI platforms are often expensive, bloated, and challenging to customize for flexible data pipelines.',
       architecture: 'Features an end-to-end analytical pipeline supporting dataset ingestion, automated schema validation, dynamic KPI metrics calculation, cross-filtering chart widgets, and real-time report generation.',
-      techStack: ['Business Intelligence', 'Data Analytics', 'Pandas', 'NumPy', 'Interactive Dashboards', 'Reporting Tools', 'Python']
+      techStack: ['Business Intelligence', 'Data Analytics', 'Pandas', 'NumPy', 'Interactive Dashboards', 'Reporting Tools', 'Python', 'Vercel'],
+      liveUrl: 'https://visualiq-ai-frontend.vercel.app/'
     },
     resume: {
       title: 'AI Resume Analysis',
