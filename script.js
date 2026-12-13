@@ -75,6 +75,15 @@
       problem: 'Non-technical stakeholders struggle to clean messy datasets and generate meaningful statistical graphs quickly.',
       architecture: 'Provides automated schema detection, missing value imputation, distribution histograms, correlation heatmaps, and customizable presentation-ready chart exports.',
       techStack: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Data Cleaning', 'Plotting APIs']
+    },
+    codereviewer: {
+      title: 'AI Code Reviewer',
+      badge: 'AUTOMATED CODE INTELLIGENCE',
+      category: 'Developer Tools & Generative AI',
+      summary: 'An AI-powered Code Reviewer that automatically analyzes source code, identifies bugs, detects potential errors, suggests improvements, and provides intelligent feedback to help developers write clean, efficient, and maintainable code.',
+      problem: 'Manual code reviews are time-consuming and often miss subtle logic bugs, security anti-patterns, and maintainability issues before code reaches production.',
+      architecture: 'Combines AST-aware code parsing with structured LLM review prompts to evaluate correctness, edge cases, complexity, and style, returning actionable line-level suggestions and refactored snippets.',
+      techStack: ['LLM', 'Python', 'Static Analysis', 'Prompt Engineering', 'REST APIs', 'Clean Code']
     }
   };
 
