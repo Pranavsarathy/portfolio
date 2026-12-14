@@ -85,6 +85,15 @@
       architecture: 'Combines AST-aware code parsing with structured LLM review prompts to evaluate correctness, edge cases, complexity, and style, returning actionable line-level suggestions and refactored snippets.',
       techStack: ['LLM', 'Python', 'Static Analysis', 'Prompt Engineering', 'REST APIs', 'Clean Code', 'Vercel'],
       liveUrl: 'https://sentinel-ai-ten-alpha.vercel.app'
+    },
+    aiengineer: {
+      title: 'Autonomous AI Engineer Platform',
+      badge: 'AUTONOMOUS SOFTWARE ENGINEERING',
+      category: 'AI Agents & Developer Platforms',
+      summary: 'End-to-end autonomous software engineering platform capable of planning, generating, testing, and iterating on full-stack codebases with multi-agent orchestration.',
+      problem: 'Building and maintaining software requires coordinating requirements breakdown, architecture design, code generation, debugging, and verification across multiple steps.',
+      architecture: 'Orchestrates specialized planner, coder, and verifier agents in a stateful LangGraph workflow with sandboxed command execution, automated error-recovery loops, and iterative refinement.',
+      techStack: ['Autonomous Agents', 'LangGraph', 'LLM', 'Python', 'Code Generation', 'REST APIs']
     }
   };
 
