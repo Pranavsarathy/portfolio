@@ -93,7 +93,8 @@
       summary: 'End-to-end autonomous software engineering platform capable of planning, generating, testing, and iterating on full-stack codebases with multi-agent orchestration.',
       problem: 'Building and maintaining software requires coordinating requirements breakdown, architecture design, code generation, debugging, and verification across multiple steps.',
       architecture: 'Orchestrates specialized planner, coder, and verifier agents in a stateful LangGraph workflow with sandboxed command execution, automated error-recovery loops, and iterative refinement.',
-      techStack: ['Autonomous Agents', 'LangGraph', 'LLM', 'Python', 'Code Generation', 'REST APIs']
+      techStack: ['Autonomous Agents', 'LangGraph', 'LLM', 'Python', 'Code Generation', 'REST APIs', 'Vercel'],
+      liveUrl: 'https://devmind-ai-platform-eight.vercel.app/auth'
     }
   };
 
