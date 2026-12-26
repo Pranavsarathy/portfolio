@@ -1477,6 +1477,41 @@ body:hover .cursor-ring.active {
   margin-top: 2px;
 }
 
+.cert-cta-row {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--cream-border);
+}
+
+.cert-drive-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 99px;
+  background: var(--cream);
+  color: var(--dark-pill-text);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 14px rgba(245, 239, 226, 0.15);
+}
+
+.cert-drive-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.cert-drive-btn:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 239, 226, 0.3);
+}
+
 /* ==========================================================================
    CONTACT SECTION
    ========================================================================== */
